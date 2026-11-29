@@ -1,0 +1,9 @@
+TIME_BLOCK_KEY,BLOCK_INDEX,BLOCK_LABEL,SHIFT_PERIOD
+1,0,00:00–02:59,Night
+2,3,03:00–05:59,Early Morning
+3,6,06:00–08:59,Morning Rush
+4,9,09:00–11:59,Midday
+5,12,12:00–14:59,Afternoon
+6,15,15:00–17:59,Evening Rush
+7,18,18:00–20:59,Late Evening
+8,21,21:00–23:59,Late Night
