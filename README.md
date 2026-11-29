@@ -7,7 +7,7 @@ A one-page Power BI dashboard that shows when Dublin waits longest for an ambula
 | File | Purpose |
 |---|---|
 | `DMV_Assignment_DERC_star_schema.ipynb` | Prepares the data. The last cell exports the four tables below |
-| `gold/fact_emergency_incidents_sample.csv` | One row per usable incident |
+| `gold/fact_emergency_incidents.csv` | One row per usable incident |
 | `gold/dim_service.csv` | Ambulance / Fire |
 | `gold/dim_date.csv` | One row per calendar day |
 | `gold/dim_time_block.csv` | The 3-hour blocks used as heatmap columns |
