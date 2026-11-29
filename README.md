@@ -36,7 +36,6 @@ A one-page Power BI dashboard that shows when Dublin waits longest for an ambula
 | `Heat Colour`, `Font Colour` | Cell background and text colour |
 | `Dashboard Title`, `Dashboard Subtitle` | Titles that follow the selected service and metric |
 | `Slowest Slot Text` | Banner naming the slowest weekday and time block |
-| `Legend Range` | Lowest and highest value in minutes, for the legend |
 
 ## Checks after loading
 
